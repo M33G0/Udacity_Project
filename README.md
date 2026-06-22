@@ -4,7 +4,7 @@
 In this project, Python is used to explore data related to bike share systems for three major cities in the United States—Chicago, New York City, and Washington. The project involves writing a script to import the data and answer interesting questions about it by computing descriptive statistics. An interactive terminal environment takes user inputs to filter the dataset by city, month, and day of the week to deliver a dynamic analysis.
 
 ## Dataset Description
-The data is provided by [Motivate](https://www.motivateco.com/), a bike share system provider for many major cities in the United States. The datasets cover the first six months of 2017 and contain six core columns:
+The datasets cover the first six months of 2017 and contain six core columns:
 * **Start Time** (e.g., 2017-01-01 00:07:57)
 * **End Time** (e.g., 2017-01-01 00:20:53)
 * **Trip Duration** (in seconds - e.g., 776)
